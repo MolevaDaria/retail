@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# Intermediate data
+data/staging/*
+!data/staging/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.zip
