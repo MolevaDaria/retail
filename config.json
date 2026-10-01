@@ -1,0 +1,15 @@
+{
+    "stores": ["WI_1", "WI_2", "WI_3"],
+    "categories": ["FOODS", "HOBBIES", "HOUSEHOLD"],
+    "start": "2011-01-29",
+    "end": "2016-04-24",
+    "region": "Wisconsin",
+    "country": "US",
+    "lat": 43.0731,
+    "lon": -89.4012,
+    "timezone": "America/Chicago",
+    "schema_version": "1.0.0",
+    "random_state": 42,
+    "api_retries": 5,
+    "api_timeout": 60
+}
