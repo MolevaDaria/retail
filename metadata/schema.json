@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "dataset": "fact_weekly_sales",
+  "grain": "week x category",
+  "primary_key": [
+    "week",
+    "cat_id"
+  ],
+  "columns": {
+    "week": "datetime64[us]",
+    "cat_id": "str",
+    "sales": "int64",
+    "temperature_mean_c": "float64",
+    "precipitation_mm": "float64",
+    "days": "int64",
+    "holiday_count": "int64",
+    "holiday_names": "str",
+    "has_holiday": "int64",
+    "region": "str",
+    "week_id": "int64",
+    "category_id": "int64"
+  }
+}
