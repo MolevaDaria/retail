@@ -1,0 +1,4 @@
+source_id,name,type,url,description,granularity,loading,storage
+M5,M5 Forecasting Accuracy,CSV,https://www.kaggle.com/competitions/m5-forecasting-accuracy/data,Исторические продажи Walmart,Товар — магазин — день,Локальные исходные файлы,data/raw/m5
+NAGER,Nager.Date,REST API / JSON,https://date.nager.at,Календарь праздничных дней,Праздничная дата,По годам,data/raw
+METEO,Open-Meteo,REST API / JSON,https://archive-api.open-meteo.com,Исторические погодные данные,День,По месяцам,data/raw

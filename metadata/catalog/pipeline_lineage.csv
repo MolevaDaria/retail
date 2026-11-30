@@ -1,0 +1,21 @@
+source,target,transformation
+M5,RAW M5,Загрузка CSV
+Nager.Date,RAW Holidays,Загрузка JSON
+Open-Meteo,RAW Weather,Загрузка JSON
+RAW M5,STAGING Sales,Агрегация продаж
+RAW Holidays,STAGING Holidays,Агрегация праздников
+RAW Weather,STAGING Weather,Агрегация погоды
+STAGING Sales,MART Candidate,Продажи
+STAGING Holidays,MART Candidate,Праздники
+STAGING Weather,MART Candidate,Погода
+Dictionaries,MART Candidate,Идентификаторы
+MART Candidate,Data Quality,Проверка данных
+Data Quality,Schema Validation,Успешная проверка
+Schema Validation,MART,Публикация
+MART,Subject Dashboard,Аналитика
+MART,Forecasting,Признаки
+Forecasting,Forecast Dashboard,Прогнозы и метрики
+Load Log,Operational Dashboard,Журнал операций
+MART,Operational Dashboard,Состояние витрины
+MART,Metadata Catalog,Паспорт и контрольная сумма
+Data Quality,Quality Reports,Результаты проверок

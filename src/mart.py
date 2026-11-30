@@ -1,4 +1,5 @@
 import pandas as pd
+from src.quality import validate_quality
 
 from src.utils import (
     CFG, MART, DICT, META,
@@ -185,30 +186,10 @@ def build_mart(sales, holidays, weather):
 
     # Предварительные проверки качества
 
-    if mart.duplicated(["week", "cat_id"]).any():
-        raise ValueError("Дубликаты ключей витрины")
+    # Расширенный контроль качества
+    validate_quality(mart)
 
-    required = [
-        "week", "cat_id", "sales",
-        "temperature_mean_c", "precipitation_mm",
-        "week_id", "category_id"
-    ]
-
-    if mart[required].isna().any().any():
-        raise ValueError(
-            "Пропуски в обязательных полях витрины"
-        )
-
-    expected = (
-        mart["week"].nunique()
-        * len(CFG["categories"])
-    )
-
-    if len(mart) != expected:
-        raise ValueError(
-            "Неполный набор недель и категорий"
-        )
-
+    # Контроль изменения схемы
     validate_schema(mart)
 
     path = MART / "fact_weekly_sales.csv"

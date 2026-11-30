@@ -1,0 +1,13 @@
+field,source,transformation,raw_layer,intermediate_layer,target,consumer
+week,M5 / calendar.csv,Начало недели — понедельник,RAW,STAGING,fact_weekly_sales.week,Предметный и прогнозный дашборды
+cat_id,M5,Отбор категорий из конфигурации,RAW,STAGING,fact_weekly_sales.cat_id,Предметный и прогнозный дашборды
+sales,M5,Сумма продаж по магазинам и категории,RAW,STAGING,fact_weekly_sales.sales,Дашборды и прогнозные модели
+temperature_mean_c,Open-Meteo,Среднее дневных температур за неделю,RAW,STAGING,fact_weekly_sales.temperature_mean_c,Анализ погоды и прогноз
+precipitation_mm,Open-Meteo,Сумма дневных осадков за неделю,RAW,STAGING,fact_weekly_sales.precipitation_mm,Анализ погоды и прогноз
+days,Open-Meteo,Количество уникальных дат недели,RAW,STAGING,fact_weekly_sales.days,Контроль качества
+holiday_count,Nager.Date,Количество уникальных праздничных дат,RAW,STAGING,fact_weekly_sales.holiday_count,Анализ праздников и прогноз
+holiday_names,Nager.Date,Объединение уникальных названий,RAW,STAGING,fact_weekly_sales.holiday_names,Календарная аналитика
+has_holiday,Nager.Date,"1, если holiday_count больше 0",RAW,STAGING,fact_weekly_sales.has_holiday,Анализ праздников и прогноз
+region,config.json,Значение региона из конфигурации,CONFIG,CONFIG,fact_weekly_sales.region,Контроль качества и метаданные
+week_id,dim_week,Соединение со справочником недель,DICTIONARIES,DICTIONARIES,fact_weekly_sales.week_id,Контроль ссылочной целостности
+category_id,dim_category,Соединение со справочником категорий,DICTIONARIES,DICTIONARIES,fact_weekly_sales.category_id,Контроль ссылочной целостности

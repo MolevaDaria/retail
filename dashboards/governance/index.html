@@ -1,0 +1,1265 @@
+
+    <!DOCTYPE html>
+    <html lang="ru">
+
+    <head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+              content="width=device-width,
+              initial-scale=1">
+
+        <title>Управление данными</title>
+
+        <script src="plotly.min.js"></script>
+
+        <style>
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                background: #f1f5f9;
+                color: #172033;
+                font-family: Arial, sans-serif;
+            }
+
+            header {
+                background: #172033;
+                color: white;
+                padding: 32px;
+            }
+
+            header h1 {
+                margin-top: 0;
+            }
+
+            main {
+                padding: 24px;
+            }
+
+            .cards {
+                display: grid;
+                grid-template-columns:
+                    repeat(auto-fit,
+                    minmax(190px, 1fr));
+                gap: 16px;
+                margin-bottom: 24px;
+            }
+
+            .card {
+                background: white;
+                border-radius: 12px;
+                padding: 22px;
+                border: 1px solid #e2e8f0;
+            }
+
+            .card-label {
+                color: #64748b;
+                font-size: 14px;
+                margin-bottom: 12px;
+            }
+
+            .card-value {
+                font-size: 30px;
+                font-weight: bold;
+            }
+
+            section {
+                background: white;
+                padding: 24px;
+                border-radius: 12px;
+                margin-bottom: 24px;
+                overflow-x: auto;
+                border: 1px solid #e2e8f0;
+            }
+
+            h2 {
+                margin-top: 0;
+            }
+
+            .data-table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 14px;
+            }
+
+            .data-table th {
+                background: #172033;
+                color: white;
+                padding: 12px;
+                text-align: left;
+            }
+
+            .data-table td {
+                padding: 10px;
+                border-bottom:
+                    1px solid #e2e8f0;
+                overflow-wrap: anywhere;
+            }
+
+            .data-table tr:nth-child(even) {
+                background: #f1f5f9;
+            }
+
+            footer {
+                padding: 24px;
+                text-align: center;
+                color: #64748b;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <header>
+
+            <h1>Управление данными</h1>
+
+            <p>
+                Data Governance |
+                Контроль качества |
+                Метаданные |
+                Data Lineage |
+                Историзация
+            </p>
+
+        </header>
+
+        <main>
+
+            <div class="cards">
+                
+    <div class="card">
+        <div class="card-label">
+            Строк витрины
+        </div>
+        <div class="card-value">
+            819
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Проверок качества
+        </div>
+        <div class="card-value">
+            18
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Успешных проверок
+        </div>
+        <div class="card-value">
+            18
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Неуспешных проверок
+        </div>
+        <div class="card-value">
+            0
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Качество данных
+        </div>
+        <div class="card-value">
+            100.0%
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Источников данных
+        </div>
+        <div class="card-value">
+            3
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Полей витрины
+        </div>
+        <div class="card-value">
+            12
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-label">
+            Версий витрины
+        </div>
+        <div class="card-value">
+            1
+        </div>
+    </div>
+    
+            </div>
+
+            
+    <section>
+        <h2>Контроль качества данных</h2>
+        <div style="height:400px; width:100%;">                            <div id="14af312c-51e9-4e60-a69c-dbac9829c9ff" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("14af312c-51e9-4e60-a69c-dbac9829c9ff")) {                    Plotly.newPlot(                        "14af312c-51e9-4e60-a69c-dbac9829c9ff",                        [{"customdata":[["\u0423\u0441\u043f\u0435\u0448\u043d\u043e"],["\u041d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u043e"]],"domain":{"x":[0.0,1.0],"y":[0.0,1.0]},"hole":0.65,"hovertemplate":"\u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442=%{customdata[0]}\u003cbr\u003e\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e=%{value}\u003cextra\u003e\u003c\u002fextra\u003e","labels":["\u0423\u0441\u043f\u0435\u0448\u043d\u043e","\u041d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u043e"],"legendgroup":"","marker":{"colors":["#16a34a","#dc2626"]},"name":"","showlegend":true,"values":{"dtype":"i1","bdata":"EgA="},"type":"pie","textinfo":"label+value+percent"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"legend":{"tracegroupgap":0},"title":{"text":"\u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044f \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0430"},"height":400,"annotations":[{"showarrow":false,"text":"100%","x":0.5,"y":0.5,"font":{"size":30}}],"font":{"family":"Arial","color":"#172033"},"margin":{"l":40,"r":40,"t":60,"b":40}},                        {"responsive": true}                    )                };            </script>        </div><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>check</th>
+      <th>description</th>
+      <th>violations</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>required_columns</td>
+      <td>Наличие обязательных столбцов</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>completeness</td>
+      <td>Пропуски обязательных значений</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>uniqueness</td>
+      <td>Дубликаты ключа неделя — категория</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>data_types</td>
+      <td>Соответствие типов данных</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>finite_values</td>
+      <td>Конечность числовых значений</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>sales_range</td>
+      <td>Неотрицательные целочисленные продажи</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>temperature_range</td>
+      <td>Температура от -60 до +60 °C</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>precipitation_range</td>
+      <td>Неотрицательное количество осадков</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>holiday_count_range</td>
+      <td>Допустимое количество праздничных дней</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>holiday_flag</td>
+      <td>Согласованность признака праздника</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>full_weeks</td>
+      <td>Наличие семи дней в каждой неделе</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>week_start</td>
+      <td>Начало недели в понедельник</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>valid_categories</td>
+      <td>Допустимые категории товаров</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>valid_region</td>
+      <td>Соответствие региону исследования</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>temporal_completeness</td>
+      <td>Полнота временного ряда</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>freshness</td>
+      <td>Актуальность относительно конца периода</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>category_fk</td>
+      <td>Ссылочная целостность категорий</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+    <tr>
+      <td>week_fk</td>
+      <td>Ссылочная целостность недель</td>
+      <td>0</td>
+      <td>OK</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>Каталог источников</h2>
+        <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>source_id</th>
+      <th>name</th>
+      <th>type</th>
+      <th>url</th>
+      <th>description</th>
+      <th>granularity</th>
+      <th>loading</th>
+      <th>storage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M5</td>
+      <td>M5 Forecasting Accuracy</td>
+      <td>CSV</td>
+      <td>https://www.kaggle.com/competitions/m5-forecasting-accuracy/data</td>
+      <td>Исторические продажи Walmart</td>
+      <td>Товар — магазин — день</td>
+      <td>Локальные исходные файлы</td>
+      <td>data/raw/m5</td>
+    </tr>
+    <tr>
+      <td>NAGER</td>
+      <td>Nager.Date</td>
+      <td>REST API / JSON</td>
+      <td>https://date.nager.at</td>
+      <td>Календарь праздничных дней</td>
+      <td>Праздничная дата</td>
+      <td>По годам</td>
+      <td>data/raw</td>
+    </tr>
+    <tr>
+      <td>METEO</td>
+      <td>Open-Meteo</td>
+      <td>REST API / JSON</td>
+      <td>https://archive-api.open-meteo.com</td>
+      <td>Исторические погодные данные</td>
+      <td>День</td>
+      <td>По месяцам</td>
+      <td>data/raw</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>Паспорт аналитической витрины</h2>
+        <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Параметр</th>
+      <th>Значение</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Идентификатор</td>
+      <td>fact_weekly_sales</td>
+    </tr>
+    <tr>
+      <td>Наименование</td>
+      <td>Недельные продажи категорий товаров</td>
+    </tr>
+    <tr>
+      <td>Предметная область</td>
+      <td>Розничная торговля</td>
+    </tr>
+    <tr>
+      <td>Ответственный</td>
+      <td>Аналитик данных</td>
+    </tr>
+    <tr>
+      <td>Версия схемы</td>
+      <td>1.0.0</td>
+    </tr>
+    <tr>
+      <td>Формат хранения</td>
+      <td>CSV</td>
+    </tr>
+    <tr>
+      <td>Гранулярность</td>
+      <td>Неделя — категория товаров</td>
+    </tr>
+    <tr>
+      <td>Первичный ключ</td>
+      <td>week, cat_id</td>
+    </tr>
+    <tr>
+      <td>Количество строк</td>
+      <td>819</td>
+    </tr>
+    <tr>
+      <td>Количество столбцов</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>Количество недель</td>
+      <td>273</td>
+    </tr>
+    <tr>
+      <td>Регион</td>
+      <td>Wisconsin</td>
+    </tr>
+    <tr>
+      <td>Начало периода</td>
+      <td>2011-01-31</td>
+    </tr>
+    <tr>
+      <td>Последняя неделя</td>
+      <td>2016-04-18</td>
+    </tr>
+    <tr>
+      <td>Метод обновления</td>
+      <td>Повторный запуск ETL</td>
+    </tr>
+    <tr>
+      <td>SHA-256</td>
+      <td>26bbc1ca076c39102eb489ea877ebc4de168eb9d459daa10c63673cad0090826</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>Словарь данных</h2>
+        <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>description</th>
+      <th>unit</th>
+      <th>source</th>
+      <th>transformation</th>
+      <th>data_type</th>
+      <th>nullable</th>
+      <th>empty_string_allowed</th>
+      <th>primary_key</th>
+      <th>foreign_key</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>week</td>
+      <td>Дата начала недели</td>
+      <td>Дата</td>
+      <td>M5 / calendar.csv</td>
+      <td>Начало недели — понедельник</td>
+      <td>datetime64[us]</td>
+      <td>False</td>
+      <td>False</td>
+      <td>True</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>cat_id</td>
+      <td>Код категории товаров</td>
+      <td>Код</td>
+      <td>M5</td>
+      <td>Отбор категорий из конфигурации</td>
+      <td>str</td>
+      <td>False</td>
+      <td>False</td>
+      <td>True</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>sales</td>
+      <td>Недельный объём продаж</td>
+      <td>Штуки</td>
+      <td>M5</td>
+      <td>Сумма продаж по магазинам и категории</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>temperature_mean_c</td>
+      <td>Средняя недельная температура</td>
+      <td>°C</td>
+      <td>Open-Meteo</td>
+      <td>Среднее дневных температур за неделю</td>
+      <td>float64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>precipitation_mm</td>
+      <td>Недельное количество осадков</td>
+      <td>мм</td>
+      <td>Open-Meteo</td>
+      <td>Сумма дневных осадков за неделю</td>
+      <td>float64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>days</td>
+      <td>Количество дней погодных наблюдений</td>
+      <td>Дни</td>
+      <td>Open-Meteo</td>
+      <td>Количество уникальных дат недели</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>holiday_count</td>
+      <td>Количество праздничных дней</td>
+      <td>Дни</td>
+      <td>Nager.Date</td>
+      <td>Количество уникальных праздничных дат</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>holiday_names</td>
+      <td>Названия праздников</td>
+      <td>Текст</td>
+      <td>Nager.Date</td>
+      <td>Объединение уникальных названий</td>
+      <td>str</td>
+      <td>False</td>
+      <td>True</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>has_holiday</td>
+      <td>Признак праздничной недели</td>
+      <td>0 / 1</td>
+      <td>Nager.Date</td>
+      <td>1, если holiday_count больше 0</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>region</td>
+      <td>Регион исследования</td>
+      <td>Текст</td>
+      <td>config.json</td>
+      <td>Значение региона из конфигурации</td>
+      <td>str</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>week_id</td>
+      <td>Идентификатор недели</td>
+      <td>Код</td>
+      <td>dim_week</td>
+      <td>Соединение со справочником недель</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>dim_week.week_id</td>
+    </tr>
+    <tr>
+      <td>category_id</td>
+      <td>Идентификатор категории</td>
+      <td>Код</td>
+      <td>dim_category</td>
+      <td>Соединение со справочником категорий</td>
+      <td>int64</td>
+      <td>False</td>
+      <td>False</td>
+      <td>False</td>
+      <td>dim_category.category_id</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>Data Lineage</h2>
+        <div style="height:550px; width:100%;">                            <div id="e63ca065-e2bb-4841-864b-a3c0df36612f" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("e63ca065-e2bb-4841-864b-a3c0df36612f")) {                    Plotly.newPlot(                        "e63ca065-e2bb-4841-864b-a3c0df36612f",                        [{"arrangement":"snap","link":{"color":"rgba(100,116,139,0.22)","source":[0,1,2,3,4,5,6,6,6,6,6],"target":[3,3,3,4,5,6,7,8,9,10,11],"value":[1,1,1,1,1,1,1,1,1,1,1]},"node":{"color":["#64748b","#64748b","#64748b","#6366f1","#6366f1","#16a34a","#2563eb","#0d9488","#0d9488","#0d9488","#d97706","#d97706"],"label":["M5","Nager.Date","Open-Meteo","RAW","STAGING","\u041a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0430","MART","\u041f\u0440\u0435\u0434\u043c\u0435\u0442\u043d\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434","\u041e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u0434\u0430\u0448\u0431\u043e\u0440\u0434","\u041f\u0440\u043e\u0433\u043d\u043e\u0437\u043d\u043e\u0435 \u044f\u0434\u0440\u043e","\u041c\u0435\u0442\u0430\u0434\u0430\u043d\u043d\u044b\u0435","\u0418\u0441\u0442\u043e\u0440\u0438\u044f \u0432\u0435\u0440\u0441\u0438\u0439"],"pad":25,"thickness":22},"type":"sankey"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"title":{"text":"\u041f\u0440\u043e\u0438\u0441\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u0435 \u0438 \u0434\u0432\u0438\u0436\u0435\u043d\u0438\u0435 \u0434\u0430\u043d\u043d\u044b\u0445"},"height":550,"font":{"family":"Arial","color":"#172033"},"margin":{"l":40,"r":40,"t":60,"b":40}},                        {"responsive": true}                    )                };            </script>        </div><p>Схема отображает основные направления движения данных. Ширина связей условная.</p><h3>Связи между компонентами</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>source</th>
+      <th>target</th>
+      <th>transformation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M5</td>
+      <td>RAW M5</td>
+      <td>Загрузка CSV</td>
+    </tr>
+    <tr>
+      <td>Nager.Date</td>
+      <td>RAW Holidays</td>
+      <td>Загрузка JSON</td>
+    </tr>
+    <tr>
+      <td>Open-Meteo</td>
+      <td>RAW Weather</td>
+      <td>Загрузка JSON</td>
+    </tr>
+    <tr>
+      <td>RAW M5</td>
+      <td>STAGING Sales</td>
+      <td>Агрегация продаж</td>
+    </tr>
+    <tr>
+      <td>RAW Holidays</td>
+      <td>STAGING Holidays</td>
+      <td>Агрегация праздников</td>
+    </tr>
+    <tr>
+      <td>RAW Weather</td>
+      <td>STAGING Weather</td>
+      <td>Агрегация погоды</td>
+    </tr>
+    <tr>
+      <td>STAGING Sales</td>
+      <td>MART Candidate</td>
+      <td>Продажи</td>
+    </tr>
+    <tr>
+      <td>STAGING Holidays</td>
+      <td>MART Candidate</td>
+      <td>Праздники</td>
+    </tr>
+    <tr>
+      <td>STAGING Weather</td>
+      <td>MART Candidate</td>
+      <td>Погода</td>
+    </tr>
+    <tr>
+      <td>Dictionaries</td>
+      <td>MART Candidate</td>
+      <td>Идентификаторы</td>
+    </tr>
+    <tr>
+      <td>MART Candidate</td>
+      <td>Data Quality</td>
+      <td>Проверка данных</td>
+    </tr>
+    <tr>
+      <td>Data Quality</td>
+      <td>Schema Validation</td>
+      <td>Успешная проверка</td>
+    </tr>
+    <tr>
+      <td>Schema Validation</td>
+      <td>MART</td>
+      <td>Публикация</td>
+    </tr>
+    <tr>
+      <td>MART</td>
+      <td>Subject Dashboard</td>
+      <td>Аналитика</td>
+    </tr>
+    <tr>
+      <td>MART</td>
+      <td>Forecasting</td>
+      <td>Признаки</td>
+    </tr>
+    <tr>
+      <td>Forecasting</td>
+      <td>Forecast Dashboard</td>
+      <td>Прогнозы и метрики</td>
+    </tr>
+    <tr>
+      <td>Load Log</td>
+      <td>Operational Dashboard</td>
+      <td>Журнал операций</td>
+    </tr>
+    <tr>
+      <td>MART</td>
+      <td>Operational Dashboard</td>
+      <td>Состояние витрины</td>
+    </tr>
+    <tr>
+      <td>MART</td>
+      <td>Metadata Catalog</td>
+      <td>Паспорт и контрольная сумма</td>
+    </tr>
+    <tr>
+      <td>Data Quality</td>
+      <td>Quality Reports</td>
+      <td>Результаты проверок</td>
+    </tr>
+  </tbody>
+</table><h3>Происхождение полей</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>source</th>
+      <th>transformation</th>
+      <th>raw_layer</th>
+      <th>intermediate_layer</th>
+      <th>target</th>
+      <th>consumer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>week</td>
+      <td>M5 / calendar.csv</td>
+      <td>Начало недели — понедельник</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.week</td>
+      <td>Предметный и прогнозный дашборды</td>
+    </tr>
+    <tr>
+      <td>cat_id</td>
+      <td>M5</td>
+      <td>Отбор категорий из конфигурации</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.cat_id</td>
+      <td>Предметный и прогнозный дашборды</td>
+    </tr>
+    <tr>
+      <td>sales</td>
+      <td>M5</td>
+      <td>Сумма продаж по магазинам и категории</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.sales</td>
+      <td>Дашборды и прогнозные модели</td>
+    </tr>
+    <tr>
+      <td>temperature_mean_c</td>
+      <td>Open-Meteo</td>
+      <td>Среднее дневных температур за неделю</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.temperature_mean_c</td>
+      <td>Анализ погоды и прогноз</td>
+    </tr>
+    <tr>
+      <td>precipitation_mm</td>
+      <td>Open-Meteo</td>
+      <td>Сумма дневных осадков за неделю</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.precipitation_mm</td>
+      <td>Анализ погоды и прогноз</td>
+    </tr>
+    <tr>
+      <td>days</td>
+      <td>Open-Meteo</td>
+      <td>Количество уникальных дат недели</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.days</td>
+      <td>Контроль качества</td>
+    </tr>
+    <tr>
+      <td>holiday_count</td>
+      <td>Nager.Date</td>
+      <td>Количество уникальных праздничных дат</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.holiday_count</td>
+      <td>Анализ праздников и прогноз</td>
+    </tr>
+    <tr>
+      <td>holiday_names</td>
+      <td>Nager.Date</td>
+      <td>Объединение уникальных названий</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.holiday_names</td>
+      <td>Календарная аналитика</td>
+    </tr>
+    <tr>
+      <td>has_holiday</td>
+      <td>Nager.Date</td>
+      <td>1, если holiday_count больше 0</td>
+      <td>RAW</td>
+      <td>STAGING</td>
+      <td>fact_weekly_sales.has_holiday</td>
+      <td>Анализ праздников и прогноз</td>
+    </tr>
+    <tr>
+      <td>region</td>
+      <td>config.json</td>
+      <td>Значение региона из конфигурации</td>
+      <td>CONFIG</td>
+      <td>CONFIG</td>
+      <td>fact_weekly_sales.region</td>
+      <td>Контроль качества и метаданные</td>
+    </tr>
+    <tr>
+      <td>week_id</td>
+      <td>dim_week</td>
+      <td>Соединение со справочником недель</td>
+      <td>DICTIONARIES</td>
+      <td>DICTIONARIES</td>
+      <td>fact_weekly_sales.week_id</td>
+      <td>Контроль ссылочной целостности</td>
+    </tr>
+    <tr>
+      <td>category_id</td>
+      <td>dim_category</td>
+      <td>Соединение со справочником категорий</td>
+      <td>DICTIONARIES</td>
+      <td>DICTIONARIES</td>
+      <td>fact_weekly_sales.category_id</td>
+      <td>Контроль ссылочной целостности</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>История версий витрины</h2>
+        <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Версия</th>
+      <th>Дата создания UTC</th>
+      <th>Версия схемы</th>
+      <th>Строк</th>
+      <th>Добавлено</th>
+      <th>Изменено</th>
+      <th>Удалено</th>
+      <th>Без изменений</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>v0001</td>
+      <td>2026-12-06T14:17:32.642857+00:00</td>
+      <td>1.0.0</td>
+      <td>819</td>
+      <td>819</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table><div style="height:100%; width:100%;">                            <div id="e46142b6-1144-4178-a3d4-12fd95b328d8" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("e46142b6-1144-4178-a3d4-12fd95b328d8")) {                    Plotly.newPlot(                        "e46142b6-1144-4178-a3d4-12fd95b328d8",                        [{"alignmentgroup":"True","hovertemplate":"\u0422\u0438\u043f \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f=\u0414\u043e\u0431\u0430\u0432\u043b\u0435\u043d\u043e\u003cbr\u003e\u0412\u0435\u0440\u0441\u0438\u044f=%{x}\u003cbr\u003e\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u0437\u0430\u043f\u0438\u0441\u0435\u0439=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"\u0414\u043e\u0431\u0430\u0432\u043b\u0435\u043d\u043e","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"\u0414\u043e\u0431\u0430\u0432\u043b\u0435\u043d\u043e","offsetgroup":"\u0414\u043e\u0431\u0430\u0432\u043b\u0435\u043d\u043e","orientation":"v","showlegend":true,"textposition":"auto","x":["v0001"],"xaxis":"x","y":{"dtype":"i2","bdata":"MwM="},"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"\u0422\u0438\u043f \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f=\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u043e\u003cbr\u003e\u0412\u0435\u0440\u0441\u0438\u044f=%{x}\u003cbr\u003e\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u0437\u0430\u043f\u0438\u0441\u0435\u0439=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u043e","marker":{"color":"#EF553B","pattern":{"shape":""}},"name":"\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u043e","offsetgroup":"\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u043e","orientation":"v","showlegend":true,"textposition":"auto","x":["v0001"],"xaxis":"x","y":{"dtype":"i1","bdata":"AA=="},"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"\u0422\u0438\u043f \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f=\u0423\u0434\u0430\u043b\u0435\u043d\u043e\u003cbr\u003e\u0412\u0435\u0440\u0441\u0438\u044f=%{x}\u003cbr\u003e\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u0437\u0430\u043f\u0438\u0441\u0435\u0439=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"\u0423\u0434\u0430\u043b\u0435\u043d\u043e","marker":{"color":"#00cc96","pattern":{"shape":""}},"name":"\u0423\u0434\u0430\u043b\u0435\u043d\u043e","offsetgroup":"\u0423\u0434\u0430\u043b\u0435\u043d\u043e","orientation":"v","showlegend":true,"textposition":"auto","x":["v0001"],"xaxis":"x","y":{"dtype":"i1","bdata":"AA=="},"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"\u0412\u0435\u0440\u0441\u0438\u044f"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"\u041a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u0437\u0430\u043f\u0438\u0441\u0435\u0439"}},"legend":{"title":{"text":"\u0422\u0438\u043f \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f"},"tracegroupgap":0},"title":{"text":"\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f \u0434\u0430\u043d\u043d\u044b\u0445 \u043f\u043e \u0432\u0435\u0440\u0441\u0438\u044f\u043c"},"barmode":"group","font":{"family":"Arial","color":"#172033"},"margin":{"l":40,"r":40,"t":60,"b":40}},                        {"responsive": true}                    )                };            </script>        </div>
+    </section>
+    
+    <section>
+        <h2>Журнал изменений последней версии</h2>
+        <p>Всего записей журнала: 819. Показано не более 20.</p><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>week</th>
+      <th>cat_id</th>
+      <th>change_type</th>
+      <th>field</th>
+      <th>old_value</th>
+      <th>new_value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2011-01-31</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-01-31</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-01-31</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-07</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-07</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-07</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-14</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-14</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-14</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-21</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-21</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-21</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-28</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-28</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-02-28</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-03-07</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-03-07</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-03-07</td>
+      <td>HOUSEHOLD</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-03-14</td>
+      <td>FOODS</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2011-03-14</td>
+      <td>HOBBIES</td>
+      <td>INSERT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+    <section>
+        <h2>Реестр файлов проекта</h2>
+        <p>Зарегистрировано файлов: 104.</p><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>path</th>
+      <th>layer</th>
+      <th>format</th>
+      <th>size_bytes</th>
+      <th>sha256</th>
+      <th>modified_at_utc</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>data/raw/holidays/US_2011.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>4983</td>
+      <td>2853006512f69b8825bf4f1fef83b36305ef66d73de8e36607d2d42ca1bed7d4</td>
+      <td>2026-12-05T19:49:50.162492+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/holidays/US_2012.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>4983</td>
+      <td>05ed0ba6f010ae61a3c961fa2f4e9ce7f547347de7d52b52a68f7f55aa73ef08</td>
+      <td>2026-12-05T19:49:50.623429+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/holidays/US_2013.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>4983</td>
+      <td>528a96626e6f9fdc2b6e3738a705535657b354470cedbb4546e0bfbb2200f8db</td>
+      <td>2026-12-05T19:49:51.065344+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/holidays/US_2014.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>4983</td>
+      <td>0bc079722ba7f2a4ae0111e35bf1336995ec0af36b3e2d7bac96591ee2bd6492</td>
+      <td>2026-12-05T19:49:51.483562+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/holidays/US_2015.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>4998</td>
+      <td>2c42f25207ee206b1527a558280b9e96d9078f5eda315bc51ab72684f0c09825</td>
+      <td>2026-12-05T19:49:51.894216+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/holidays/US_2016.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>5028</td>
+      <td>07152c2cb58ae6676bcc5bec0e1a780530c7e2b36e4e6a340e78c2378178e690</td>
+      <td>2026-12-05T19:49:52.216820+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/m5/calendar.csv</td>
+      <td>data/raw</td>
+      <td>csv</td>
+      <td>103469</td>
+      <td>d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5</td>
+      <td>2026-09-29T17:40:10.069263+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/m5/manifest.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>261</td>
+      <td>67d047d7a7f57d90f2c544b3b76f01a1dc775b499a960fbe0e530ee35cda9fd3</td>
+      <td>2026-12-05T19:49:49.677296+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/m5/sales_train_validation.csv</td>
+      <td>data/raw</td>
+      <td>csv</td>
+      <td>120007726</td>
+      <td>f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724</td>
+      <td>2020-06-01T11:59:26+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-01.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1783</td>
+      <td>f6de31395ad65530892961cd514de5123a27cfc31286fb5b315b55632a3e71ed</td>
+      <td>2026-12-05T19:49:52.629717+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-02.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1645</td>
+      <td>ce0b14ebbcfc23168ec147101aeb89ad1d721889e4c6137835f47421af0fe460</td>
+      <td>2026-12-05T19:49:53.084753+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-03.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1758</td>
+      <td>384f0fc2ca2b7d78301db1b841036f3b3e3fc05ea0bee40f4bc4678b13d0b5c0</td>
+      <td>2026-12-05T19:49:53.551891+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-04.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1706</td>
+      <td>4e197917b78eb979dc409cc515673aca5075190ebe9913b1d175ddbc8767487f</td>
+      <td>2026-12-05T19:49:54.030358+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-05.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1765</td>
+      <td>24d2b0a94b1f81ccc15ae2e79ca5be70218408188b073d129300c67aae414070</td>
+      <td>2026-12-05T19:49:54.487334+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-06.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1733</td>
+      <td>f61b1e6ef8d00a42d91b13fc04a91df2c34ee2ff33fd5e95a2f068d19822632f</td>
+      <td>2026-12-05T19:49:54.946063+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-07.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1773</td>
+      <td>e624f392bf6306ce38ce52eaa013f2f104c10c9c65111bdfdce7c268e38aa142</td>
+      <td>2026-12-05T19:49:55.398273+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-08.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1773</td>
+      <td>e60321485c59e9f7725876b644b5968d69a18221fdc25e86ed03675b11c4b070</td>
+      <td>2026-12-05T19:49:55.880161+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-09.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1727</td>
+      <td>c9f8e34997ff4ce668c049e495530e7b810b1a0add310be18735aa8ddafab986</td>
+      <td>2026-12-05T19:49:56.336915+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-10.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1757</td>
+      <td>c0574bf33c19bdfad8e47e7aa869f4c3bf21edb17e0e2095c472444e8154f19b</td>
+      <td>2026-12-05T19:49:56.804735+00:00</td>
+    </tr>
+    <tr>
+      <td>data/raw/weather/43.0731_-89.4012_America_Chicago/2011-11.json</td>
+      <td>data/raw</td>
+      <td>json</td>
+      <td>1706</td>
+      <td>8a1cbb6fbba78f930125707576279e4837bf1fd578b17e8aec7ec9fd9c3faa29</td>
+      <td>2026-12-05T19:49:57.153597+00:00</td>
+    </tr>
+  </tbody>
+</table>
+    </section>
+    
+
+        </main>
+
+        <footer>
+            Прогнозно-аналитическая система
+            мониторинга продаж
+        </footer>
+
+    </body>
+
+    </html>
+    

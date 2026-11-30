@@ -1,0 +1,19 @@
+check,description,violations,status
+required_columns,Наличие обязательных столбцов,0,OK
+completeness,Пропуски обязательных значений,0,OK
+uniqueness,Дубликаты ключа неделя — категория,0,OK
+data_types,Соответствие типов данных,0,OK
+finite_values,Конечность числовых значений,0,OK
+sales_range,Неотрицательные целочисленные продажи,0,OK
+temperature_range,Температура от -60 до +60 °C,0,OK
+precipitation_range,Неотрицательное количество осадков,0,OK
+holiday_count_range,Допустимое количество праздничных дней,0,OK
+holiday_flag,Согласованность признака праздника,0,OK
+full_weeks,Наличие семи дней в каждой неделе,0,OK
+week_start,Начало недели в понедельник,0,OK
+valid_categories,Допустимые категории товаров,0,OK
+valid_region,Соответствие региону исследования,0,OK
+temporal_completeness,Полнота временного ряда,0,OK
+freshness,Актуальность относительно конца периода,0,OK
+category_fk,Ссылочная целостность категорий,0,OK
+week_fk,Ссылочная целостность недель,0,OK

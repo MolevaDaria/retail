@@ -1,0 +1,47 @@
+{
+  "dataset_id": "fact_weekly_sales",
+  "name": "Недельные продажи категорий товаров",
+  "description": "Аналитическая витрина продаж с погодными и календарными факторами",
+  "domain": "Розничная торговля",
+  "owner_role": "Аналитик данных",
+  "schema_version": "1.0.0",
+  "storage_format": "CSV",
+  "path": "data/mart/fact_weekly_sales.csv",
+  "grain": "Неделя — категория товаров",
+  "primary_key": [
+    "week",
+    "cat_id"
+  ],
+  "rows": 819,
+  "columns": 12,
+  "weeks": 273,
+  "categories": [
+    "FOODS",
+    "HOBBIES",
+    "HOUSEHOLD"
+  ],
+  "stores": [
+    "WI_1",
+    "WI_2",
+    "WI_3"
+  ],
+  "region": "Wisconsin",
+  "period_start": "2011-01-31",
+  "period_end": "2016-04-18",
+  "weather_reference": {
+    "city": "Madison",
+    "latitude": 43.0731,
+    "longitude": -89.4012,
+    "timezone": "America/Chicago",
+    "limitation": "Погода в репрезентативной точке, а не среднее по штату"
+  },
+  "sources": [
+    "M5",
+    "NAGER",
+    "METEO"
+  ],
+  "update_method": "Повторный запуск ETL",
+  "sha256": "26bbc1ca076c39102eb489ea877ebc4de168eb9d459daa10c63673cad0090826",
+  "run_id": "a55cace5-0304-45ba-84a2-e85b4378d294",
+  "generated_at_utc": "2026-12-06T14:43:02.740517+00:00"
+}

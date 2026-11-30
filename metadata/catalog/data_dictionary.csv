@@ -1,0 +1,13 @@
+field,description,unit,source,transformation,data_type,nullable,empty_string_allowed,primary_key,foreign_key
+week,Дата начала недели,Дата,M5 / calendar.csv,Начало недели — понедельник,datetime64[us],False,False,True,
+cat_id,Код категории товаров,Код,M5,Отбор категорий из конфигурации,str,False,False,True,
+sales,Недельный объём продаж,Штуки,M5,Сумма продаж по магазинам и категории,int64,False,False,False,
+temperature_mean_c,Средняя недельная температура,°C,Open-Meteo,Среднее дневных температур за неделю,float64,False,False,False,
+precipitation_mm,Недельное количество осадков,мм,Open-Meteo,Сумма дневных осадков за неделю,float64,False,False,False,
+days,Количество дней погодных наблюдений,Дни,Open-Meteo,Количество уникальных дат недели,int64,False,False,False,
+holiday_count,Количество праздничных дней,Дни,Nager.Date,Количество уникальных праздничных дат,int64,False,False,False,
+holiday_names,Названия праздников,Текст,Nager.Date,Объединение уникальных названий,str,False,True,False,
+has_holiday,Признак праздничной недели,0 / 1,Nager.Date,"1, если holiday_count больше 0",int64,False,False,False,
+region,Регион исследования,Текст,config.json,Значение региона из конфигурации,str,False,False,False,
+week_id,Идентификатор недели,Код,dim_week,Соединение со справочником недель,int64,False,False,False,dim_week.week_id
+category_id,Идентификатор категории,Код,dim_category,Соединение со справочником категорий,int64,False,False,False,dim_category.category_id
