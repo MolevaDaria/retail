@@ -374,3 +374,781 @@ e205bc7c-5c86-4366-a93b-3a65ed6049e4,2026-12-05T19:52:28.527976+00:00,raw_weathe
 84a89a25-03ed-43f0-8970-2e6301520f31,2026-12-05T21:03:36.658632+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
 84a89a25-03ed-43f0-8970-2e6301520f31,2026-12-05T21:03:36.670710+00:00,mart,STAGING,success,819,819,2016-04-18,Сформирована аналитическая витрина
 d134d4bf-86c2-46a9-8148-7a28dd92703a,2026-12-05T21:03:37.213043+00:00,subject_dashboard,MART,success,819,1,,Сформирован предметный HTML-дашборд
+d134d4bf-86c2-46a9-8148-7a28dd92703a,2026-12-05T21:03:37.279569+00:00,operational_dashboard,MART and LOG,success,375,1,,Сформирован операционный HTML-дашборд
+4c1f6a08-9319-4524-885d-6fa562b6cce3,2026-12-06T13:40:27.085583+00:00,forecasting,MART,success,819,180,2016-04-18,Обучение и временная валидация моделей
+010e742e-722e-4720-b7c7-71caa0069ba7,2026-12-06T14:08:55.208605+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.538598+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.543537+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.545296+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.546139+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.546795+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.547420+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.548259+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.548805+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.557321+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.558368+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.559316+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.560243+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.561101+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.562016+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.562849+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.563674+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.564486+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.565264+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.566078+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.566870+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.567657+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.568374+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.569089+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.569804+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.570617+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.571309+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.572007+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.572835+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.573659+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.574477+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.575169+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.575880+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.576671+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.577579+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.578689+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.579645+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.580469+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.581411+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.582194+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.583023+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.583826+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.584594+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.585443+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.586300+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.587132+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.588002+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.588744+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.589554+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.590354+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.591160+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.591931+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.592817+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.593666+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.594548+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.595339+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.596223+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.597049+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.597842+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.598637+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.599462+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.600395+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.601214+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.602011+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.602812+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.603600+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.604894+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.605686+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.606483+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.607271+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.608155+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.608928+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:29.609710+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:33.207384+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:33.231866+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:33.238004+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:33.253305+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+1dc265ba-bf30-49d7-93d7-17e46d31d41d,2026-12-06T14:09:33.256695+00:00,mart,STAGING,success,819,819,2016-04-18,Сформирована аналитическая витрина
+14333459-c0d0-4fb1-a350-3619258e4b57,2026-12-06T14:10:12.827586+00:00,data_quality,MART,failed,819,0,,"Проверок: 18, нарушено: 1"
+0e575a44-19a7-4304-aee0-8bf87edbfe1f,2026-12-06T14:10:35.431804+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+70c4c635-f221-41fc-ab5f-b46ab0022345,2026-12-06T14:14:17.350266+00:00,metadata,PROJECT,success,819,0,,Источников: 3; полей: 12; связей: 20; файлов: 104
+6e1c1371-f41f-461c-8f4e-7a7a8d7468e2,2026-12-06T14:17:32.643498+00:00,historization,MART,success,819,819,2016-04-18,Создана версия v0001
+df07cc46-1c1d-4c76-80f1-ce3398b414c9,2026-12-06T14:18:02.674473+00:00,historization,MART,skipped,819,0,,Данные не изменились
+5eb8c576-296f-411d-9b5a-ca6eec81fb31,2026-12-06T14:42:44.602689+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+a55cace5-0304-45ba-84a2-e85b4378d294,2026-12-06T14:43:02.927601+00:00,metadata,PROJECT,success,819,0,,Источников: 3; полей: 12; связей: 20; файлов: 104
+78ecdbc1-b1b5-4d3e-b383-c80cad354d9b,2026-12-06T14:43:09.259189+00:00,governance_dashboard,METADATA / HISTORY,success,18,1,,Сформирован дашборд управления данными
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.989725+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.994693+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.996415+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.997148+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.997711+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.998254+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.998855+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:45.999492+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.008037+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.009036+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.010007+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.010940+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.011962+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.012890+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.013730+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.014570+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.015429+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.016232+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.017037+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.017809+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.018516+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.019224+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.019929+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.020646+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.021452+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.022154+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.022849+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.023667+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.024486+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.025295+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.025993+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.026689+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.027495+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.028226+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.029164+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.030119+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.030937+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.031804+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.032505+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.033201+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.033896+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.034588+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.035298+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.036110+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.036895+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.037712+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.038394+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.039180+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.039964+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.040889+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.041624+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.042451+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.043305+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.044176+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.044951+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.045831+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.046677+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.047458+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.048246+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.049037+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.049913+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.050715+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.051493+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.052266+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.053043+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.054294+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.055165+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.055950+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.056740+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.057510+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.058261+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+b987e5fb-9f90-42b3-8a6d-cf5bea926cd9,2026-12-06T14:52:46.059035+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.363071+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.364667+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.365379+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.365929+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.366443+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.366928+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.367416+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.367892+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.369589+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.370443+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.371197+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.371917+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.372784+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.373504+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.374199+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.374891+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.375586+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.376274+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.376935+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.377748+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.378576+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.379356+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.380094+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.380811+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.381537+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.382262+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.382977+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.383667+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.384332+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.384997+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.385671+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.386352+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.387011+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.387682+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.388359+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.389021+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.389698+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.390358+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.391024+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.391697+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.392340+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.393009+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.393700+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.394375+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.395035+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.395691+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.396341+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.397024+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.397701+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.398448+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.399132+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.399829+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.400502+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.401168+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.401840+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.402511+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.403171+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.403840+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.404511+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.405173+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.405841+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.406494+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.407157+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.407800+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.408457+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.409102+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.409743+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.410383+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.411023+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.411667+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.412316+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:46.412963+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:50.095699+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:50.119849+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+7c27374f-6522-4864-9628-bd41ddbd6f29,2026-12-06T14:52:50.126545+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.440482+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.442082+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.442822+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.443422+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.443964+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.444487+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.445162+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.445666+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.447379+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.448287+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.449073+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.449916+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.450993+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.451848+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.452612+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.453466+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.454461+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.455255+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.456345+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.457187+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.457930+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.458666+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.459374+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.460092+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.460805+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.461486+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.462151+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.462829+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.463502+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.464175+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.464848+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.465568+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.466552+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.467385+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.468225+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.468982+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.469721+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.470625+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.471605+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.472595+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.473389+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.474121+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.474909+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.475605+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.476286+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.476989+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.477759+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.478552+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.479264+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.480106+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.480902+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.481631+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.482373+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.483277+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.484087+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.484810+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.485495+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.486237+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.487042+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.487867+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.488786+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.489528+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.490234+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.490900+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.491577+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.492277+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.492957+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.493618+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.494316+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.494969+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.495625+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:50.496294+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:54.163380+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:54.186805+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:54.192290+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:54.208686+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+f8e52f7b-2538-48a8-b19f-fd0abe7c2dbf,2026-12-06T14:52:54.212075+00:00,mart,STAGING,success,819,819,2016-04-18,Сформирована аналитическая витрина
+89b0cfbc-057d-483c-aefe-6fe71ba43c78,2026-12-06T14:52:54.470591+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+d296be13-8ea5-4626-b0d3-d6ae073ee4eb,2026-12-06T14:52:54.720429+00:00,historization,MART,skipped,819,0,,Данные не изменились
+2f405789-1f47-4263-9741-6f9c04e0f728,2026-12-06T14:52:57.532965+00:00,forecasting,MART,success,819,180,2016-04-18,Обучение и временная валидация моделей
+de6c10f3-3f49-4a2d-8534-40eaf12d75f5,2026-12-06T14:52:58.070364+00:00,subject_dashboard,MART,success,819,1,,Сформирован предметный HTML-дашборд
+de6c10f3-3f49-4a2d-8534-40eaf12d75f5,2026-12-06T14:52:58.137209+00:00,operational_dashboard,MART and LOG,success,691,1,,Сформирован операционный HTML-дашборд
+e12f6fe8-7ef3-4e01-b630-dddd557c9fc4,2026-12-06T14:52:58.480248+00:00,metadata,PROJECT,success,819,0,,Источников: 3; полей: 12; связей: 20; файлов: 106
+de27f779-5613-474e-ad48-77b3306c2e65,2026-12-06T14:52:58.860713+00:00,governance_dashboard,METADATA / HISTORY,success,18,1,,Сформирован дашборд управления данными
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.408296+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.412807+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.414148+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.414869+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.415437+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.415976+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.416496+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.417013+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.424100+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.425114+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.425988+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.426892+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.427894+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.428754+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.429577+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.430411+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.431234+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.432032+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.432841+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.433684+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.434517+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.435232+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.435950+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.436662+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.437459+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.438162+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.438865+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.439691+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.440510+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.441332+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.442026+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.442721+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.443516+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.444245+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.445036+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.445722+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.446421+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.447379+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.448413+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.449340+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.450451+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.451254+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.452236+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.453145+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.454068+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.454963+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.456236+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.457087+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.457916+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.458828+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.459584+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.460448+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.461335+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.462241+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.463030+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.463930+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.464803+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.465595+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.466392+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.467190+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.468075+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.468859+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.469641+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.470428+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.471222+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.472395+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.473235+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.474240+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.475229+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.476691+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.477586+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+c999853d-d6c6-4197-a1d7-829b062345d7,2026-12-06T14:53:27.478653+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.775789+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.777296+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.778049+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.778585+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.779074+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.779572+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.780056+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.780542+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.782233+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.783063+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.783821+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.784534+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.785393+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.786111+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.786801+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.787487+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.788191+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.788868+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.789539+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.790214+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.790878+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.791549+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.792207+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.792869+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.793528+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.794177+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.794817+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.795464+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.796109+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.796758+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.797407+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.798066+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.798710+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.799362+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.800006+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.800645+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.801321+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.801964+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.802611+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.803264+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.803909+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.804554+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.805211+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.805856+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.806518+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.807172+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.807816+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.808453+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.809112+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.809828+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.810471+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.811119+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.811761+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.812423+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.813092+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.813759+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.814411+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.815066+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.815724+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.816369+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.817016+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.817665+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.818328+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.818976+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.819628+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.820283+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.820935+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.821587+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.822237+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.822916+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.823572+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:27.824217+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:31.553158+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:31.577719+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+60a3be23-6bb3-4559-a0cd-0676ff2da573,2026-12-06T14:53:31.583694+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.882787+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.884321+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.885041+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.885579+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.886096+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.886595+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.887239+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.887725+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.889363+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.890197+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.890967+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.891699+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.892427+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.893158+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.893864+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.894569+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.895268+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.895974+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.896661+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.897344+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.898009+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.898698+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.899369+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.900047+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.900718+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.901417+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.902081+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.902758+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.903451+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.904112+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.904766+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.905424+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.906100+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.906768+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.907429+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.908100+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.908773+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.909435+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.910108+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.910775+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.911450+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.912110+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.912859+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.913539+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.914207+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.914883+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.915551+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.916214+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.916868+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.917530+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.918194+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.918866+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.919718+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.920646+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.921431+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.922203+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.922944+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.923664+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.924379+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.925056+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.925747+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.926444+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.927145+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.927817+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.928481+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.929150+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.929825+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.930493+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.931168+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.931839+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.932505+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:31.933172+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:35.667497+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:35.693405+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:35.699033+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:35.716043+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+85d0e4db-6096-40f5-96f2-02a002c17b25,2026-12-06T14:53:35.719217+00:00,mart,STAGING,success,819,819,2016-04-18,Сформирована аналитическая витрина
+d0252a29-0f9f-448b-86c1-0b855e2fdf0e,2026-12-06T14:53:35.984294+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+46cf5d84-1d4f-4491-aa23-794bd663e395,2026-12-06T14:53:36.225529+00:00,historization,MART,skipped,819,0,,Данные не изменились
+4971aade-f66b-4842-8f59-ee0ef60969ea,2026-12-06T14:53:38.928039+00:00,forecasting,MART,success,819,180,2016-04-18,Обучение и временная валидация моделей
+dbcd0e3d-e4a9-4efd-a042-1e330dcd30a8,2026-12-06T14:53:39.469182+00:00,subject_dashboard,MART,success,819,1,,Сформирован предметный HTML-дашборд
+dbcd0e3d-e4a9-4efd-a042-1e330dcd30a8,2026-12-06T14:53:39.559969+00:00,operational_dashboard,MART and LOG,success,922,1,,Сформирован операционный HTML-дашборд
+fba3b445-4313-4d24-8b90-4602f1e6dcea,2026-12-06T14:53:39.906379+00:00,metadata,PROJECT,success,819,0,,Источников: 3; полей: 12; связей: 20; файлов: 106
+b54a1108-aa63-4a18-b848-ca39498e78db,2026-12-06T14:53:40.302757+00:00,governance_dashboard,METADATA / HISTORY,success,18,1,,Сформирован дашборд управления данными
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.823920+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.826718+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.827843+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.828557+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.829303+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.829847+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.830385+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.830910+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.833404+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.834333+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.835261+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.836185+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.837180+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.838044+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.838871+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.839668+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.840466+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.841249+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.842208+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.843169+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.843997+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.844697+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.845385+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.846280+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.847071+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.847763+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.848458+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.849272+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.850075+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.850878+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.851552+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.852239+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.853018+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.853734+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.854493+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.855204+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.855880+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.856673+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.857391+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.858064+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.858740+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.859426+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.860196+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.861100+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.862116+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.864841+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.865679+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.866519+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.867314+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.868182+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.868910+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.869713+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.870541+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.871402+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.872170+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.872952+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.873706+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.874487+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.875272+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.876051+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.876927+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.877703+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.878456+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.879205+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.879967+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.881186+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.881976+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.882750+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.883546+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.884339+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.885079+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+b9b6bd09-7fdb-4a70-b27e-c9d973a0d1c4,2026-12-06T14:59:49.885843+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.223471+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.225237+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.226048+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.226768+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.227397+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.228014+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.228580+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.229245+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.231210+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.232075+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.232859+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.233796+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.234877+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.235712+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.236482+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.237376+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.238313+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.239174+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.240051+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.241002+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.241840+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.242734+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.243567+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.244421+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.245162+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.245859+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.246555+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.247249+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.247964+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.248654+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.249434+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.250251+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.251027+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.251757+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.252467+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.253177+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.253982+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.254774+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.255510+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.256241+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.256928+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.257700+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.258629+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.259441+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.260185+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.260931+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.261601+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.262262+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.262936+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.263686+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.264362+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.265021+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.265746+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.266659+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.267381+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.268066+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.268742+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.269430+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.270169+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.271006+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.271809+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.272678+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.273512+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.274427+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.275262+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.276006+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.276783+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.277591+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.278305+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.279054+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.279851+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:50.280719+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:53.882897+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:53.906690+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+5a8e21b4-82f3-4251-bab2-44b4fc437c4f,2026-12-06T14:59:53.912530+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.212854+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,sales_train_validation.csv: файл не изменился
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.214352+00:00,raw_m5,M5 CSV,skipped,0,0,2016-04-24,calendar.csv: файл не изменился
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.215075+00:00,raw_holidays,Nager.Date,skipped,16,0,2011,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.215618+00:00,raw_holidays,Nager.Date,skipped,16,0,2012,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.216112+00:00,raw_holidays,Nager.Date,skipped,16,0,2013,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.216596+00:00,raw_holidays,Nager.Date,skipped,16,0,2014,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.217263+00:00,raw_holidays,Nager.Date,skipped,16,0,2015,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.217760+00:00,raw_holidays,Nager.Date,skipped,16,0,2016,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.219470+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.220292+00:00,raw_weather,Open-Meteo,skipped,28,0,2011-02-28,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.221056+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.221782+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.222498+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-05-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.223209+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-06-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.223908+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-07-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.224608+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-08-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.225298+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-09-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.225995+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-10-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.226680+00:00,raw_weather,Open-Meteo,skipped,30,0,2011-11-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.227410+00:00,raw_weather,Open-Meteo,skipped,31,0,2011-12-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.228090+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.228767+00:00,raw_weather,Open-Meteo,skipped,29,0,2012-02-29,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.229446+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.230127+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.230808+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-05-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.231482+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-06-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.232147+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-07-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.232816+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-08-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.233484+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-09-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.234143+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-10-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.234806+00:00,raw_weather,Open-Meteo,skipped,30,0,2012-11-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.235480+00:00,raw_weather,Open-Meteo,skipped,31,0,2012-12-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.236152+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.236826+00:00,raw_weather,Open-Meteo,skipped,28,0,2013-02-28,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.237498+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.238162+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.238821+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-05-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.239482+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-06-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.240148+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-07-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.240803+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-08-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.241458+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-09-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.242130+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-10-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.242868+00:00,raw_weather,Open-Meteo,skipped,30,0,2013-11-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.243551+00:00,raw_weather,Open-Meteo,skipped,31,0,2013-12-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.244216+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.244905+00:00,raw_weather,Open-Meteo,skipped,28,0,2014-02-28,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.245561+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.246229+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.246891+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-05-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.247580+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-06-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.248258+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-07-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.248931+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-08-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.249620+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-09-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.250295+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-10-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.250975+00:00,raw_weather,Open-Meteo,skipped,30,0,2014-11-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.251639+00:00,raw_weather,Open-Meteo,skipped,31,0,2014-12-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.252300+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.252967+00:00,raw_weather,Open-Meteo,skipped,28,0,2015-02-28,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.253637+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.254287+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.254958+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-05-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.255617+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-06-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.256287+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-07-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.256949+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-08-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.257624+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-09-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.258291+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-10-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.258946+00:00,raw_weather,Open-Meteo,skipped,30,0,2015-11-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.259614+00:00,raw_weather,Open-Meteo,skipped,31,0,2015-12-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.260274+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-01-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.260934+00:00,raw_weather,Open-Meteo,skipped,29,0,2016-02-29,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.261575+00:00,raw_weather,Open-Meteo,skipped,31,0,2016-03-31,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:54.262213+00:00,raw_weather,Open-Meteo,skipped,30,0,2016-04-30,cached
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:57.925567+00:00,staging_sales,M5 CSV,success,30490,819,2016-04-18,Недельная агрегация продаж
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:57.951009+00:00,staging_holidays,Nager.Date,success,96,68,2016-04-24,Агрегация праздничных дат
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:57.956535+00:00,staging_weather,Open-Meteo,success,1913,273,2016-04-24,Недельная агрегация погоды
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:57.971400+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+5e980773-2fbe-469a-a0e4-7dcf57ef2b10,2026-12-06T14:59:57.974900+00:00,mart,STAGING,success,819,819,2016-04-18,Сформирована аналитическая витрина
+2c8c5df8-a222-49a3-b29b-f28624f7ec80,2026-12-06T14:59:58.243086+00:00,data_quality,MART,success,819,0,,"Проверок: 18, нарушено: 0"
+a8e1fa87-87ad-4b90-9eba-823a2199a9cf,2026-12-06T14:59:58.490684+00:00,historization,MART,skipped,819,0,,Данные не изменились
+076a7f61-c8ee-4947-a4c7-e6ada63fbd7a,2026-12-06T15:00:23.262317+00:00,forecasting,MART,success,819,180,2016-04-18,Обучение и временная валидация моделей
+0dd8c3ce-3d9a-4038-9beb-d4714606fae0,2026-12-06T15:00:23.907157+00:00,subject_dashboard,MART,success,819,1,,Сформирован предметный HTML-дашборд

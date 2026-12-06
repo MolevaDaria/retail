@@ -1,6 +1,6 @@
 {
-  "run_id": "5eb8c576-296f-411d-9b5a-ca6eec81fb31",
-  "checked_at_utc": "2026-12-06T14:42:44.600271+00:00",
+  "run_id": "2c8c5df8-a222-49a3-b29b-f28624f7ec80",
+  "checked_at_utc": "2026-12-06T14:59:58.241032+00:00",
   "dataset": "fact_weekly_sales",
   "rows": 819,
   "total_checks": 18,

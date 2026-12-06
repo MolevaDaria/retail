@@ -1,0 +1,120 @@
+{
+  "run_id": "2c8c5df8-a222-49a3-b29b-f28624f7ec80",
+  "checked_at_utc": "2026-12-06T14:59:58.241032+00:00",
+  "dataset": "fact_weekly_sales",
+  "rows": 819,
+  "total_checks": 18,
+  "passed_checks": 18,
+  "failed_checks": 0,
+  "passed": true,
+  "checks": [
+    {
+      "check": "required_columns",
+      "description": "Наличие обязательных столбцов",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "completeness",
+      "description": "Пропуски обязательных значений",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "uniqueness",
+      "description": "Дубликаты ключа неделя — категория",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "data_types",
+      "description": "Соответствие типов данных",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "finite_values",
+      "description": "Конечность числовых значений",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "sales_range",
+      "description": "Неотрицательные целочисленные продажи",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "temperature_range",
+      "description": "Температура от -60 до +60 °C",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "precipitation_range",
+      "description": "Неотрицательное количество осадков",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "holiday_count_range",
+      "description": "Допустимое количество праздничных дней",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "holiday_flag",
+      "description": "Согласованность признака праздника",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "full_weeks",
+      "description": "Наличие семи дней в каждой неделе",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "week_start",
+      "description": "Начало недели в понедельник",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "valid_categories",
+      "description": "Допустимые категории товаров",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "valid_region",
+      "description": "Соответствие региону исследования",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "temporal_completeness",
+      "description": "Полнота временного ряда",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "freshness",
+      "description": "Актуальность относительно конца периода",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "category_fk",
+      "description": "Ссылочная целостность категорий",
+      "violations": 0,
+      "status": "OK"
+    },
+    {
+      "check": "week_fk",
+      "description": "Ссылочная целостность недель",
+      "violations": 0,
+      "status": "OK"
+    }
+  ]
+}
